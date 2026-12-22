@@ -67,7 +67,8 @@ app.delete('/api/blogs/:id', (req, res) => {
     });
 });
 
-// sunucu bu kardeş ile ayakta bekliyor
-app.listen(3000, () => {
-    console.log("Sunucu calisiyor: http://localhost:3000");
+
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => {
+    console.log(`Sunucu ${PORT} portunda çalışıyor`);
 });
