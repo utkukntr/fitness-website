@@ -1,0 +1,112 @@
+body {
+    background-color: #000;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: rgba(21, 21, 21, 0.70);
+    width: 100%;
+    height: 5.625rem; /* 90px */
+    padding: 0.75rem; /* 12px */
+    position: fixed;
+    top: 0;
+    left: 0;
+    font-family: "New Amsterdam", sans-serif;
+}
+
+.bds-header {
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+
+main {
+    font-family: "Tomorrow", sans-serif;
+    padding-top: 5.625rem; /* 90px */
+    flex: 1;
+}
+
+.bds-container {
+    max-width: 71.25rem;
+    margin: 3rem auto;
+    padding: 0 1rem;
+}
+
+.bds-card {
+    background-color: #151515;
+    color: #fff;
+    border: 0.0625rem solid #444;
+    padding: 1.5rem;
+}
+
+.bds-card h4 {
+    margin-bottom: 1rem;
+}
+
+.bds-password-card {
+    padding: 1rem 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.bds-password-card .form-label {
+    font-weight: 700;
+}
+
+.bds-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+.bds-field {
+    margin-bottom: 1rem;
+}
+
+.bds-input {
+    background-color: #000;
+    color: #fff;
+    border-color: #444;
+}
+
+.bds-input:focus {
+    background-color: #000;
+    color: #fff;
+    border-color: #888;
+    box-shadow: none;
+}
+
+.bds-input::placeholder {
+    color: #777;
+}
+
+.bds-submit-btn {
+    width: 100%;
+    font-weight: 700;
+}
+
+/* bds.js içinden gelen blog satırları için */
+.bds-blog-item {
+    background-color: #000;
+    color: #fff;
+    border: 0.0625rem solid #444;
+    border-radius: 0.375rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.bds-empty {
+    color: #adb5bd;
+    margin: 0;
+}

@@ -1,0 +1,46 @@
+.blog-section {
+    max-width: 71.25rem;
+    margin: 3rem auto;
+    padding: 0 1rem;
+    color: #fff;
+}
+
+.blog-intro {
+    margin-bottom: 3rem;
+}
+
+
+
+.blog-intro p {
+    color: #adb5bd;
+    margin: 0;
+}
+
+.blog-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* blog.js içinden gelen kartlar için */
+.blog-card {
+    background-color: #151515;
+    color: #fff;
+    border: 0.0625rem solid #444;
+}
+
+
+.blog-summary {
+    color: #adb5bd;
+}
+
+.blog-divider {
+    border-color: #444;
+}
+
+.blog-content {
+    white-space: pre-line;
+    line-height: 1.7;
+}
+
+

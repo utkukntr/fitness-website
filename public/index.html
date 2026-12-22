@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="tr" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/index.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=New+Amsterdam:wght@400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Tomorrow:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <title>EKFit Anasayfa</title>
+</head>
+<body>
+    <ekfit-header></ekfit-header>
+
+    <main>
+        <section class="hero">
+            <video class="hero-video" autoplay muted loop playsinline>
+                <source src="assets/videos/hero.mp4" type="video/mp4">
+            </video>
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-text">
+                <h1 class="hero-title"><b>Sıradan Bir Spor Salonu Değil; Sana Özel Bir Antrenman Alanı.</b></h1>
+                <br>
+                <h2 class="hero-desc">Bireysel üyeliklerin yarattığı karmaşadan uzak, tamamen sana ayrılmış saatlerde uzman eğitmenlerle birebir çalış.</h2>
+            </div>
+        </section>
+
+        <section class="about">
+            <div class="about-text hidden">
+                <h1>Seçkin Branşlarda Uzmanlık, Tamamen Size Özel Bir Alan.</h1>
+                <p>Standart spor salonlarının kalabalığından ve gürültüsünden tamamen izole edilmiş stüdyomuzda, sporu kişiselleştirilmiş bir ayrıcalığa dönüştürüyoruz. Genel salon kullanımına kapalı, yalnızca randevulu ve birebir eğitime ayrılmış yapımızla; kapıdan girdiğiniz andan itibaren tüm alanı ve dikkati sadece size ayırıyoruz. <br>
+                    <br> Stüdyomuzda Fitness, Boks ve Pilates disiplinlerinin her biri, kendi alanının uzman personal trainer’ları tarafından saf ve profesyonel haliyle uygulanır. Seçtiğiniz branşta sıradan şablonlardan uzak, tamamen hedeflerinize ve seviyenize özel kurgulanmış birebir eğitim alırsınız.</p>
+                <p class="about-highlight">Branşında Uzman Kadro • Kişiye Özel Planlama • %100 Randevulu Sistem</p>
+            </div>
+
+            <div class="about-img">
+                <img src="assets/images/about.png" alt="EKFit Stüdyo">
+            </div>
+        </section>
+
+        <!-- https://getbootstrap.com/docs/6.0/components/carousel/#examples -->
+        <section class="comments w-75 mx-auto">
+            <div id="carouselMultiple" class="carousel slide hidden" data-bs-ends="stop" style="--bs-carousel-items: 3; --bs-carousel-items-gap: 1rem;">
+                <div class="comments-header d-flex justify-content-between align-items-center">
+                    <h5 class="comments-title mb-0">Bize gelen yorumlar</h5>
+                    <div class="d-flex gap-2">
+                        <button class="carousel-arrow-btn" type="button" data-bs-target="#carouselMultiple" data-bs-slide="prev" aria-label="Önceki yorumlar">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                                <path fill-rule="evenodd" d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0"/>
+                            </svg>
+                        </button>
+                        <button class="carousel-arrow-btn" type="button" data-bs-target="#carouselMultiple" data-bs-slide="next" aria-label="Sonraki yorumlar">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                                <path fill-rule="evenodd" d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="carousel-inner">
+                    <div class="carousel-item"><img src="assets/images/comments/1.png" class="d-block w-100 rounded-5" alt="Müşteri yorumu 1"></div>
+                    <div class="carousel-item"><img src="assets/images/comments/2.png" class="d-block w-100 rounded-5" alt="Müşteri yorumu 2"></div>
+                    <div class="carousel-item"><img src="assets/images/comments/3.png" class="d-block w-100 rounded-5" alt="Müşteri yorumu 3"></div>
+                    <div class="carousel-item"><img src="assets/images/comments/4.png" class="d-block w-100 rounded-5" alt="Müşteri yorumu 4"></div>
+                    <div class="carousel-item"><img src="assets/images/comments/5.png" class="d-block w-100 rounded-5" alt="Müşteri yorumu 5"></div>
+                    <div class="carousel-item"><img src="assets/images/comments/6.png" class="d-block w-100 rounded-5" alt="Müşteri yorumu 6"></div>
+                    <div class="carousel-item"><img src="assets/images/comments/7.png" class="d-block w-100 rounded-5" alt="Müşteri yorumu 7"></div>
+                    <div class="carousel-item"><img src="assets/images/comments/8.png" class="d-block w-100 rounded-5" alt="Müşteri yorumu 8"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <ekfit-footer></ekfit-footer>
+
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/animasyon.js"></script>
+</body>
+</html>

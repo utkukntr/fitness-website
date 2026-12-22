@@ -1,0 +1,110 @@
+body {
+    background-color: rgb(0, 0, 0);
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: rgba(21, 21, 21, 0.70);
+    width: 100%;
+    height: 5.625rem; /* 90px */
+    padding: 0.75rem; /* 12px */
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    font-family: "New Amsterdam", sans-serif;
+}
+
+main {
+    font-family: "Tomorrow", sans-serif;
+    padding-top: 5.625rem; /* 90px */
+    flex: 1;
+}
+
+header .logo .logo-image img {
+    height: 6.875rem; /* 110px */
+    width: 6.875rem; /* 110px */
+    margin-top: -0.625rem; /* -10px */
+    margin-bottom: -1.875rem; /* -30px */
+    position: relative;
+    z-index: 10;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    flex-shrink: 0;
+}
+
+.tabs {
+    flex-grow: 1;
+}
+
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-shrink: 0;
+}
+
+.whatsapp,
+.instagram {
+    flex-shrink: 0;
+}
+
+.nav-underline {
+    --bs-nav-link-color: #ffffff;
+    --bs-nav-link-hover-color: #da0000;
+    --bs-nav-underline-link-active-color: #ff0000;
+}
+
+.nav-underline .nav-link {
+    font-size: 1.875rem; /* 30px */
+}
+
+.whatsapp a svg,
+.instagram a svg {
+    width: 3.75rem; /* 60px */
+    height: 3.75rem; /* 60px */
+    color: white;
+    transition: color 0.2s;
+}
+
+.whatsapp a svg:hover,
+.instagram a svg:hover {
+    color: #ff0000;
+}
+
+footer {
+    background-color: rgba(21, 21, 21, 0.70);
+    width: 100%;
+    padding: 1.25rem;
+    text-align: center;
+    font-family: "Tomorrow", sans-serif;
+    color: #ffffff;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+/* Scroll ile ekrana giren elementler için açılış animasyonu */
+.hidden {
+    opacity: 0;
+    filter: blur(4px);
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+.show {
+    opacity: 1;
+    filter: blur(0);
+    transform: translate(0, 0);
+}
