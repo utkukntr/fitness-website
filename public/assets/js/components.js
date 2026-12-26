@@ -1,5 +1,5 @@
 // Ortak Header Bileşeni (<ekfit-header>)
-// Tüm sayfalarda aynı üst menüyü tek dosyadan yönetmek için Web Component kullanıyoruz.
+// tüm sayfalarda aynı üst menüyü tek dosyadan yönetmek için web component kullanıyoruz
 class EkfitHeader extends HTMLElement {
     connectedCallback() {
         this.innerHTML = `
@@ -56,6 +56,9 @@ class EkfitFooter extends HTMLElement {
         `;
     }
 }
+
+// htmlelement connectedcallback ve custom elements için
+// https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_custom_elements
 
 customElements.define("ekfit-header", EkfitHeader);
 customElements.define("ekfit-footer", EkfitFooter);

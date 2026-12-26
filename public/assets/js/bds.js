@@ -22,6 +22,9 @@ async function bloglariListele() {
 }
 
 // blogları ekle
+// https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
+// https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function
+// https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify
 async function blogEkle() {
     const sifre = document.getElementById('sifre').value;
     const baslik = document.getElementById('baslik').value;
@@ -47,6 +50,9 @@ async function blogEkle() {
 }
 
 // blogları sil
+// https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
+// https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function
+
 async function blogSil(id) {
     const sifre = document.getElementById('sifre').value;
 
