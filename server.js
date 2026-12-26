@@ -3,8 +3,11 @@ const db = require('./database'); // database.js dosyasını çağırıyoruz
 
 const app = express();
 
-app.use(express.json());           // gelen .json verilerini okumak için
-app.use(express.static('public')); // database ve server.js'ini public dışı tutuyoruz güvenlik için
+// app get post delete ve id ile params için kaynak
+// https://expressjs.com/en/5x/guide/routing/
+
+app.use(express.json());           // gelen .json verilerini okumak için https://expressjs.com/en/5x/api/express
+app.use(express.static('public')); // database ve server.js'ini public dışı tutuyoruz güvenlik için https://expressjs.com/en/5x/starter/static-files/
 
 // blogları çekme .post /blogs kısmı için
 app.get('/api/blogs', (req, res) => {
@@ -66,6 +69,8 @@ app.delete('/api/blogs/:id', (req, res) => {
         });
     });
 });
+
+// https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status hata kodlarını buradan öğrendim
 
 
 const PORT = process.env.PORT || 3000;
